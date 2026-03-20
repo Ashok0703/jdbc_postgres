@@ -16,13 +16,13 @@ public class JDBCconnectivity {
      */
     public static void main(String[] args) throws SQLException {
         commit_demo2();
-       // commit_demo();
-        //callfunction_table();
-        //callfunction_column();
-       // callfunction_row();
-        //delete();
-       //readrecords();
-        //insert();
+        commit_demo();
+        callfunction_table();
+        callfunction_column();
+        callfunction_row();
+        delete();
+       readrecords();
+        insert();
     }
     public static void readrecords(){
         Connection conn;
